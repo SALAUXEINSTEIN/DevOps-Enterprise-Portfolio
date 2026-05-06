@@ -1,0 +1,23 @@
+version: '3.8'
+
+services:
+  web-app:
+    build: .
+    ports:
+      - "8080:8080"
+    networks:
+      - devops-network
+    depends_on:
+      - redis-cache
+    restart: always
+
+  redis-cache:
+    image: redis:alpine
+    ports:
+      - "6379:6379"
+    networks:
+      - devops-network
+
+networks:
+  devops-network:
+    driver: bridge

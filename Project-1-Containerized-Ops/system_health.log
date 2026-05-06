@@ -1,0 +1,12 @@
+Starting System Health Check: Wed May  6 13:04:49 WAT 2026
+------------------------------------
+[1] Checking Disk Usage...
+SUCCESS: Disk space is healthy at 2%.
+[2] Checking Memory Usage...
+Memory Usage: 1170/7897MB (14.82%)
+[3] Checking Active Docker Containers...
+NAMES                                       STATUS
+project-1-containerized-ops-web-app-1       Up 20 minutes
+project-1-containerized-ops-redis-cache-1   Up 20 minutes
+------------------------------------
+Health Check Complete. Logs saved.
